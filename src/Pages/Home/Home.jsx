@@ -5,7 +5,7 @@ import Apps from '../Apps/Apps';
 
 const Home = () => {
     const homeAppsData = useLoaderData();
-    // console.log(homeAppsData);
+    console.log(homeAppsData);
 
     return (
         <div>

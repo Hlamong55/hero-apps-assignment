@@ -1,0 +1,578 @@
+[
+  {
+    "image": "https://images.icon-icons.com/2108/PNG/512/discord_icon_130958.png",
+    "title": "Discord",
+    "companyName": "Discord Inc.",
+    "id": 23,
+    "description": "Discord is the definitive platform for community and organized communication, evolving far beyond its gaming roots. Users can create private, highly customizable **servers** complete with different text and voice **channels**, allowing for structured discussions and real-time collaboration. It supports high-quality **voice and video calls**, screen sharing for presentations or collaborative work, and seamless file sharing. Beyond these core features, Discord integrates **Bots** for moderation, music playback, and customized functionality, dramatically extending its utility. The platform offers a **low-latency connection** crucial for live gaming and streaming, alongside robust **server boosting** options for premium perks. Its versatile design caters equally to professional teams needing a unified hub and large public communities seeking organized engagement and event hosting, truly merging work and social life. The user base can manage detailed **permissions** to control access at the channel and role level, ensuring security and structure. **Stage Channels** provide a dedicated format for large, broadcast-style audio events, perfect for AMAs or webinars. Discord’s API allows developers to build rich, custom integrations, making it a powerful ecosystem for any kind of online community, from development houses to educational groups.",
+    "size": 150,
+    "reviews": 8000000,
+    "ratingAvg": 4.5,
+    "downloads": 500000000,
+    "ratings": [
+      { "name": "1 star", "count": 400000 },
+      { "name": "2 star", "count": 300000 },
+      { "name": "3 star", "count": 700000 },
+      { "name": "4 star", "count": 1900000 },
+      { "name": "5 star", "count": 4700000 }
+    ]
+  },
+  {
+    "image": "https://etimg.etb2bimg.com/thumb/116861281.cms?width=400&height=300",
+    "title": "Google Pay",
+    "companyName": "Google LLC",
+    "id": 16,
+    "description": "Google Pay is the secure, contactless payment solution that streamlines your transactions both online and in physical stores. It utilizes advanced security features like **tokenization** to protect your card details, meaning your actual card number is never shared during a transaction. Beyond simple payments, it allows users to **send and receive money instantly** from peers, securely store digital copies of **loyalty cards, tickets, and boarding passes**, and track detailed purchase history, creating a unified digital wallet experience. The application provides seamless integration with multiple bank accounts and major credit cards, supporting quick QR code scans for merchant payments. Furthermore, Google Pay often includes **reward programs and special offers** from various partners, enhancing its value beyond mere transaction processing and ensuring compliance with all local financial regulations for maximum reliability. The app offers a clear, consolidated view of all spending across different cards and accounts, aiding in personal finance management. Users can easily redeem rewards and cashback offers directly within the app's interface. It also supports transit payments in many major cities, turning your phone into a travel card. The high level of encryption and the requirement for screen lock or biometric verification for transactions solidify its position as one of the safest mobile payment gateways available globally.",
+    "size": 100,
+    "reviews": 5000000,
+    "ratingAvg": 4.2,
+    "downloads": 1000000000,
+    "ratings": [
+      { "name": "1 star", "count": 600000 },
+      { "name": "2 star", "count": 300000 },
+      { "name": "3 star", "count": 900000 },
+      { "name": "4 star", "count": 1100000 },
+      { "name": "5 star", "count": 2100000 }
+    ]
+  },
+  {
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/39/Google_Maps_icon_%282015-2020%29.svg/1200px-Google_Maps_icon_%282015-2020%29.svg.png",
+    "title": "Google Maps",
+    "companyName": "Google LLC",
+    "id": 22,
+    "description": "More than just a navigation tool, Google Maps is your comprehensive guide to the world, mapping over 220 countries and territories. It provides **real-time traffic updates** and **turn-by-turn GPS navigation** optimized for driving, walking, cycling, and public transit. Users can discover millions of businesses, read and write detailed reviews, view **Street View** for ground-level visuals, and even download areas for **offline use**, making it essential for planning trips and daily commutes. The app continually updates its data to reflect changes in road infrastructure and public transport schedules. It offers dynamic rerouting based on sudden traffic jams or accidents, saving users valuable time. Furthermore, its 'Explore' feature highlights popular local spots, restaurants, and attractions based on user preference, making it an indispensable tool for urban exploration and global travel. The platform actively solicits contributions from **Local Guides** to enhance the accuracy of business information and user reviews. Users can choose from multiple transport modes, including ride-sharing options and detailed public transport routes with timetables. Accessibility features, such as wheelchair-accessible routes and voice guidance, ensure it is usable by everyone. The ability to create and share custom lists of favorite places adds a personalized layer for travel planning and local discovery, making it the definitive geographical knowledge base.",
+    "size": 180,
+    "reviews": 16000000,
+    "ratingAvg": 4.3,
+    "downloads": 10000000000,
+    "ratings": [
+      { "name": "1 star", "count": 900000 },
+      { "name": "2 star", "count": 800000 },
+      { "name": "3 star", "count": 2100000 },
+      { "name": "4 star", "count": 3900000 },
+      { "name": "5 star", "count": 8300000 }
+    ]
+  },
+  {
+    "image": "https://www.freeiconspng.com/uploads/amazon-icon-9.png",
+    "title": "Amazon Shopping",
+    "companyName": "Amazon Mobile LLC",
+    "id": 8,
+    "description": "Amazon Shopping offers mobile access to millions of products across every category, from electronics and books to groceries and fashion. The app provides a seamless and personalized shopping experience, featuring **personalized recommendations**, easy **order tracking** with real-time updates, and highly secure payment methods. Its focus on customer reviews and fast, reliable delivery options ensures you can shop anything, anywhere, with total confidence. Innovative features like **Image Search** allow users to find products by simply taking a photo, while **Subscribe & Save** simplifies recurring purchases. The mobile interface is optimized for one-click purchasing, making checkout incredibly fast. Amazon's A-to-z Guarantee provides robust buyer protection, securing every transaction against potential issues, which underpins its status as a global retail leader. **Alexa integration** allows for voice-activated search and ordering, enhancing hands-free convenience. The platform actively promotes **small and medium businesses** through dedicated sections and badges, supporting a diverse marketplace. Features like **Try Before You Buy** in apparel and detailed augmented reality views for furniture enhance the mobile shopping experience. With a constantly expanding fulfillment network and commitment to rapid delivery, Amazon provides unparalleled scale and efficiency in modern e-commerce.",
+    "size": 160,
+    "reviews": 8000000,
+    "ratingAvg": 4.6,
+    "downloads": 500000000,
+    "ratings": [
+      { "name": "1 star", "count": 300000 },
+      { "name": "2 star", "count": 200000 },
+      { "name": "3 star", "count": 600000 },
+      { "name": "4 star", "count": 1800000 },
+      { "name": "5 star", "count": 5100000 }
+    ]
+  },
+  {
+    "image": "https://upload.wikimedia.org/wikipedia/commons/0/05/Facebook_Logo_%282019%29.png",
+    "title": "Facebook",
+    "companyName": "Meta Platforms, Inc.",
+    "id": 7,
+    "description": "Facebook serves as the central hub for connecting with your entire social network, offering tools for sharing life’s moments and engaging with global news. Users can share **status updates, photos, and live videos**, join specialized **Groups** centered on common interests, and utilize the **Marketplace** for buying and selling local items. It’s designed to keep you updated with your friends, community events, and the latest trends through a dynamic, personalized news feed. The platform supports extensive customization of privacy settings, allowing granular control over who sees your shared content. Beyond personal connections, Facebook is a powerhouse for business, offering **Pages** and targeted advertising tools for global reach. Its robust event planning features simplify organizing gatherings, and the integrated **Messenger** functionality ensures private, immediate communication across the platform's vast user base. **Facebook Watch** provides a dedicated tab for video content, including original programming and creator series. The development of **Metaverse** technology signifies the platform's ambition to integrate immersive virtual reality into social connection. Its commitment to accessibility includes features like automatic photo descriptions for the visually impaired. Facebook remains a multifaceted digital utility, blending personal communication, entertainment, commerce, and news consumption into a single application.",
+    "size": 120,
+    "reviews": 25000000,
+    "ratingAvg": 4.1,
+    "downloads": 5000000000,
+    "ratings": [
+      { "name": "1 star", "count": 2500000 },
+      { "name": "2 star", "count": 1300000 },
+      { "name": "3 star", "count": 3200000 },
+      { "name": "4 star", "count": 4800000 },
+      { "name": "5 star", "count": 11200000 }
+    ]
+  },
+  {
+    "image": "https://static.vecteezy.com/system/resources/thumbnails/017/396/804/small_2x/netflix-mobile-application-logo-free-png.png",
+    "title": "Netflix",
+    "companyName": "Netflix, Inc.",
+    "id": 6,
+    "description": "Netflix is the premier subscription video-on-demand service, offering an extensive, constantly updated library of films, TV shows, and critically acclaimed **Netflix Originals**. The platform uses powerful **personalization algorithms** to suggest content based on your viewing habits, ensuring endless discovery. Users can download titles for **offline viewing**, create multiple profiles, and enjoy **ad-free streaming** in high definition across all connected devices. The service supports a wide range of devices, from smart TVs to mobile phones, with seamless cross-platform continuity. Its adaptive streaming technology adjusts video quality automatically to match the user's internet connection, minimizing buffering issues. Parental controls are comprehensive, allowing families to safely manage viewing content for children. Furthermore, the 'Skip Intro' button and binge-watching optimization demonstrate Netflix's focus on a highly convenient user experience. The 'My List' feature provides an easy way to bookmark content for future viewing, while the **Top 10** lists provide real-time trending data within the user's region. **Tudum**, the companion site and in-app feature, provides behind-the-scenes content and detailed information about shows. Recent expansion into mobile **Gaming** adds further value to the subscription, offering a curated selection of ad-free mobile titles. Netflix remains a global leader by continuously balancing original content investment with technological innovations for superior user engagement.",
+    "size": 150,
+    "reviews": 10000000,
+    "ratingAvg": 4.5,
+    "downloads": 1000000000,
+    "ratings": [
+      { "name": "1 star", "count": 600000 },
+      { "name": "2 star", "count": 400000 },
+      { "name": "3 star", "count": 900000 },
+      { "name": "4 star", "count": 2100000 },
+      { "name": "5 star", "count": 6100000 }
+    ]
+  },
+  {
+    "image": "https://upload.wikimedia.org/wikipedia/commons/e/ef/Youtube_logo.png",
+    "title": "YouTube",
+    "companyName": "Google LLC",
+    "id": 5,
+    "description": "YouTube is the world’s largest platform for video content, serving as a hub for entertainment, education, and user-generated media. It allows users to **upload their own videos**, **subscribe to creators**, and stream everything from short vlogs and music videos to full-length documentaries and live news. Its powerful recommendation system ensures a continuous flow of personalized content, making it the definitive source for watching and discovering video worldwide. The platform offers diverse monetization options for creators, including the **Partner Program and Super Chat**, fostering a robust creator economy. Features like **YouTube Shorts** compete directly with short-form video formats, broadening its appeal. Viewers benefit from customizable playback speed, closed captions in multiple languages, and the option for a premium, ad-free experience through YouTube Premium. It is constantly evolving its algorithms to enhance content discovery and platform engagement. **YouTube Music** provides a dedicated streaming service integrated with the main video library, leveraging official music content. The platform's commitment to **educational content** is vast, hosting countless tutorials and academic lectures. Creators use the **Community Tab** to engage with subscribers outside of video uploads through posts and polls. Live streaming capabilities are robust, allowing real-time events, gaming, and news coverage, cementing its status as a dominant digital media ecosystem.",
+    "size": 180,
+    "reviews": 22000000,
+    "ratingAvg": 4.3,
+    "downloads": 10000000000,
+    "ratings": [
+      { "name": "1 star", "count": 1400000 },
+      { "name": "2 star", "count": 900000 },
+      { "name": "3 star", "count": 2500000 },
+      { "name": "4 star", "count": 4800000 },
+      { "name": "5 star", "count": 12400000 }
+    ]
+  },
+  {
+    "image": "https://ritalinboy.com/app/uploads/2022/05/148-1487614_spotify-logo-small-spotify-logo-transparent-hd-png.png",
+    "title": "Spotify",
+    "companyName": "Spotify AB",
+    "id": 4,
+    "description": "Spotify is the leading digital music, podcast, and video service that gives you instant access to millions of tracks and episodes. The app excels in **music discovery** through personalized playlists (like Discover Weekly) and customized radio stations. Users can enjoy music across various devices, download content for **offline listening**, and follow their favorite artists, making it the ultimate mobile jukebox for every mood and moment. The service offers a seamless transition between its free, ad-supported tier and its premium subscription, which provides ad-free playback, higher audio quality, and unlimited skips. It actively supports the podcasting community, hosting exclusive content and powerful discovery tools for audio storytelling. The **Spotify Connect** feature allows users to flawlessly control playback on speakers, smart devices, and other platforms, making the listening experience truly ubiquitous. **Canvas** adds short, looping visual art to tracks, enhancing the aesthetic experience. The **Collaborative Playlists** feature lets friends build shared soundtracks, fostering social listening. Spotify's powerful data analytics allow artists to track their audience demographic and engagement in real-time. With continuous algorithm refinement and exclusive content partnerships, Spotify maintains its edge as the world's most personalized and comprehensive audio streaming service, adapting its offerings to reflect global music trends.",
+    "size": 95,
+    "reviews": 9000000,
+    "ratingAvg": 4.5,
+    "downloads": 1000000000,
+    "ratings": [
+      { "name": "1 star", "count": 400000 },
+      { "name": "2 star", "count": 350000 },
+      { "name": "3 star", "count": 800000 },
+      { "name": "4 star", "count": 2100000 },
+      { "name": "5 star", "count": 5450000 }
+    ]
+  },
+  {
+    "image": "https://img.freepik.com/premium-photo/square-tiktok-logo-isolated-white-background_469489-1029.jpg?semt=ais_hybrid&w=740&q=80",
+    "title": "TikTok",
+    "companyName": "TikTok Pte. Ltd.",
+    "id": 3,
+    "description": "TikTok is the premier platform for short-form mobile video, characterized by its highly addictive, personalized 'For You' feed. It empowers users to **create, edit, and share creative clips** using an extensive library of effects, filters, and viral sounds. Its unique recommendation algorithm allows anyone to achieve widespread visibility, making it a cultural powerhouse for trend creation, music discovery, and instantaneous global connection. The app provides robust, professional-grade **video editing tools** right in the palm of your hand, including trimming, speed control, and sound mixing. Its **Duet and Stitch** features encourage user collaboration and content reaction, driving viral cycles. TikTok has become a primary driver of new music hits, using its massive sound library to influence global charts. The platform also includes comprehensive safety features and parental controls, balancing creative freedom with user protection. The **In-App Live Stream** feature allows creators to engage with their audience in real-time, facilitating tips and direct interaction. The **Creator Fund** provides financial support to popular users, incentivizing consistent content creation. TikTok's algorithm famously disregards a user's follower count, democratizing content discovery. Its highly localized content streams ensure that global trends are quickly adapted to local markets, defining its rapid cultural impact worldwide.",
+    "size": 200,
+    "reviews": 11000000,
+    "ratingAvg": 4.4,
+    "downloads": 3000000000,
+    "ratings": [
+      { "name": "1 star", "count": 900000 },
+      { "name": "2 star", "count": 600000 },
+      { "name": "3 star", "count": 1000000 },
+      { "name": "4 star", "count": 2300000 },
+      { "name": "5 star", "count": 7200000 }
+    ]
+  },
+  {
+    "image": "https://upload.wikimedia.org/wikipedia/commons/6/6b/WhatsApp.svg",
+    "title": "WhatsApp Messenger",
+    "companyName": "WhatsApp LLC",
+    "id": 2,
+    "description": "WhatsApp is the most widely used messaging service globally, offering **end-to-end encrypted** text, voice, and video communication for maximum privacy and security. It facilitates high-quality **voice and video calls**, large group chats, and easy sharing of documents, photos, and location. It seamlessly integrates with your phone's contacts, providing a simple, reliable, and free way to connect with billions of users across the world. The service includes the popular **Status** feature, allowing users to share short, ephemeral updates similar to Stories. WhatsApp Business caters to small and large enterprises, enabling direct customer communication, automated responses, and product catalog displays. The introduction of secure **Payments** in select regions is expanding its utility beyond communication. Furthermore, its reliable message delivery, even on slow connections, ensures continuous connectivity for its massive global user base. **Disappearing Messages** offers an optional layer of privacy by automatically deleting conversations after a set time. Users can utilize **Communities** to organize large groups of people under a shared banner, offering better management tools for administrators. **Multi-device support** allows users to link their account to several devices without needing the primary phone to be online. This commitment to security, reliability, and continuous feature expansion solidifies WhatsApp's essential role in modern global digital communication.",
+    "size": 115,
+    "reviews": 15000000,
+    "ratingAvg": 4.5,
+    "downloads": 5000000000,
+    "ratings": [
+      { "name": "1 star", "count": 700000 },
+      { "name": "2 star", "count": 400000 },
+      { "name": "3 star", "count": 1200000 },
+      { "name": "4 star", "count": 2600000 },
+      { "name": "5 star", "count": 9600000 }
+    ]
+  },
+  {
+    "image": "https://upload.wikimedia.org/wikipedia/commons/a/a5/Instagram_icon.png",
+    "title": "Instagram",
+    "companyName": "Meta Platforms, Inc.",
+    "id": 1,
+    "description": "Instagram is the leading visual social media platform, specializing in the sharing of engaging photos, short **Reels** videos, and time-sensitive **Stories**. It is designed for creative expression and personal branding, featuring advanced **editing tools, filters, and direct messaging**. The platform's Explore page uses sophisticated algorithms to help users discover new creators, trends, and content tailored to their visual interests. The integrated **Shopping** feature allows users to discover and purchase products directly from brand posts without leaving the app. **Instagram Live** facilitates real-time interaction and broadcasting for creators and businesses. The platform offers a diverse range of interactive stickers and polls for Stories, encouraging high user engagement. Moreover, the robust API supports third-party integrations for professional analytics and scheduling, cementing its status as a key marketing and influence platform. The development of **Threads** as a text-focused companion app diversifies the platform's utility for long-form thoughts. **Branded Content Tools** provide transparency for paid partnerships, supporting the influencer economy. Users can curate their feeds with the option to follow only favorites or see posts chronologically. Its ongoing investment in sophisticated AR filters and visual effects keeps it at the forefront of mobile photo and video sharing innovation.",
+    "size": 130,
+    "reviews": 12000000,
+    "ratingAvg": 4.6,
+    "downloads": 1000000000,
+    "ratings": [
+      { "name": "1 star", "count": 500000 },
+      { "name": "2 star", "count": 300000 },
+      { "name": "3 star", "count": 900000 },
+      { "name": "4 star", "count": 2400000 },
+      { "name": "5 star", "count": 8200000 }
+    ]
+  },
+  {
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/16/Microsoft_PowerPoint_2013-2019_logo.svg/1128px-Microsoft_PowerPoint_2013-2019_logo.svg.png",
+    "title": "Microsoft PowerPoint",
+    "companyName": "Microsoft Corporation",
+    "id": 29,
+    "description": "Microsoft PowerPoint is the industry standard for creating professional, dynamic presentations across all devices. It provides a full suite of tools for designing **impactful slides** with rich media, customizable themes, and sophisticated **animations and transitions**. Users can easily **collaborate in real-time** with colleagues, track changes, and present wirelessly, ensuring their ideas are communicated clearly and persuasively. The mobile app maintains **full fidelity** of the desktop formatting, preventing layout issues when presenting on the go. Features like **Presenter Coach** use AI to provide feedback on pacing and tone, helping users improve their public speaking skills. Cloud integration with OneDrive ensures all changes are automatically saved and accessible from any device. The robust set of design templates and SmartArt graphics makes it easy for even beginners to create visually stunning, professional-grade decks. **Morph transition** allows for smooth, cinematic movement of objects between slides, elevating visual storytelling. The **Design Ideas** feature automatically suggests compelling layout and visual improvements based on content. Its comprehensive integration with other Microsoft 365 apps allows seamless embedding of data from Excel or Word directly into the slides. The ability to record voice-over narration and export presentations as video makes it a versatile tool for both live and asynchronous communication.",
+    "size": 110,
+    "reviews": 3000000,
+    "ratingAvg": 4.4,
+    "downloads": 500000000,
+    "ratings": [
+      { "name": "1 star", "count": 150000 },
+      { "name": "2 star", "count": 100000 },
+      { "name": "3 star", "count": 450000 },
+      { "name": "4 star", "count": 800000 },
+      { "name": "5 star", "count": 1500000 }
+    ]
+  },
+  {
+    "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRWQmKvZzM7NeNuWl3SCSdzWEeBjt9yzUiPlg&s",
+    "title": "Pinterest",
+    "companyName": "Pinterest, Inc.",
+    "id": 21,
+    "description": "Pinterest functions as a visual discovery engine and digital mood board, designed to help users find and save ideas (Pins) for every facet of life. It’s perfect for exploring **recipes, home decor, fashion trends, and travel inspiration**. Users can create **organized boards** to plan projects, bookmark tutorials, and visually manifest their goals, making it an invaluable tool for ideation and creative planning. The platform utilizes **Visual Search** technology (Pinterest Lens), allowing users to take a photo of an object and instantly find related Pins and products. **Idea Pins** (multi-page video content) provide a storytelling format for tutorials and guides, enhancing the creative learning experience. The app’s shopping functionality is deeply integrated, enabling users to click on Pins and immediately be directed to retail purchase pages. Its core strength lies in its ability to translate abstract ideas and visual inspiration into actionable plans and purchases. Users can maintain **Secret Boards** for private planning or sharing only with specific collaborators. The system is designed to surface timeless inspiration rather than ephemeral posts, making saved content perpetually relevant. **Personalized recommendations** constantly adapt to subtle shifts in user taste and interest, ensuring the content is always fresh and highly targeted. Features for small businesses and content creators include analytics to track Pin performance, facilitating growth and monetization within the visual ecosystem.",
+    "size": 140,
+    "reviews": 9000000,
+    "ratingAvg": 4.5,
+    "downloads": 1000000000,
+    "ratings": [
+      { "name": "1 star", "count": 500000 },
+      { "name": "2 star", "count": 300000 },
+      { "name": "3 star", "count": 800000 },
+      { "name": "4 star", "count": 2200000 },
+      { "name": "5 star", "count": 5200000 }
+    ]
+  },
+  {
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/82/Telegram_logo.svg/1024px-Telegram_logo.svg.png",
+    "title": "Telegram",
+    "companyName": "Telegram FZ-LLC",
+    "id": 14,
+    "description": "Telegram is a cloud-based messaging platform renowned for its **speed, high security, and extensive features**. It offers end-to-end encryption in Secret Chats, supports massive **group chats (up to 200,000 members)**, and allows for sharing large files (up to 2GB). Its unique channels feature makes it a powerful broadcasting tool, and its desktop/mobile **sync** ensures messages and files are instantly accessible from any device. The platform's open API supports third-party **Bots** for diverse functions, ranging from task automation to gaming. Its core cloud infrastructure ensures that the entire chat history and media are securely stored and do not rely on local device storage. Telegram’s commitment to privacy includes self-destructing messages, photos, and videos. It is frequently updated with unique features like customizable themes and powerful search filters, making it a highly advanced and feature-rich communication client. **Video editing tools** are integrated for quick modifications before sending media. The platform’s unique sticker packs and animated emojis provide rich, expressive communication options. **Scheduled messages** allow users to write a message now and have it sent later, enhancing personal organization. Its commitment to transparency regarding data collection, combined with its focus on fast delivery and massive scale, makes it a favored choice for large communities and users prioritizing data control.",
+    "size": 125,
+    "reviews": 7000000,
+    "ratingAvg": 4.4,
+    "downloads": 1000000000,
+    "ratings": [
+      { "name": "1 star", "count": 600000 },
+      { "name": "2 star", "count": 400000 },
+      { "name": "3 star", "count": 1000000 },
+      { "name": "4 star", "count": 1700000 },
+      { "name": "5 star", "count": 3300000 }
+    ]
+  },
+  {
+    "image": "https://images.squarespace-cdn.com/content/v1/5fb0aea913eba3050d739796/1605414815712-1NCQFW8FON7JSSG9AWFE/sb_icon.c56b2ca.png",
+    "title": "SketchBook",
+    "companyName": "Autodesk Inc.",
+    "id": 30,
+    "description": "SketchBook is a professional-grade drawing and painting application optimized for digital artists. It provides a comprehensive set of **brushes, layers, and intuitive drawing tools** designed for precise sketching, inking, and coloring. Its minimalist interface stays out of the way, allowing professionals and aspiring artists alike to maximize their creativity and produce high-quality artwork with true-to-life canvas realism. The app supports a full range of **pen and tablet input** pressure sensitivity, mimicking traditional art media. Features like **predictive stroke** automatically smooth out lines and correct shapes, aiding precision. It includes a variety of perspective guides, symmetry tools, and flip canvas options essential for complex compositions. The unlimited layer capacity, blending modes, and robust export options (including PSD files) make SketchBook a powerful, non-destructive tool for serious digital creation. The **Copic Color Library** is fully integrated, providing a professional palette system for artists. Its ability to handle large canvas sizes without significant performance lag makes it suitable for high-resolution print work. The **Custom Brush** creation tool allows artists to import and design their own unique textures and stamps. SketchBook's cross-platform availability ensures that artists can work on their projects seamlessly across desktop and mobile environments, offering maximum creative flexibility and a truly focused artistic workflow.",
+    "size": 180,
+    "reviews": 1200000,
+    "ratingAvg": 4.3,
+    "downloads": 50000000,
+    "ratings": [
+      { "name": "1 star", "count": 50000 },
+      { "name": "2 star", "count": 40000 },
+      { "name": "3 star", "count": 100000 },
+      { "name": "4 star", "count": 300000 },
+      { "name": "5 star", "count": 710000 }
+    ]
+  },
+  {
+    "image": "https://i.pinimg.com/736x/65/25/ea/6525ea3430a2145e472ce030dd98bdcb.jpg",
+    "title": "Snapchat",
+    "companyName": "Snap Inc.",
+    "id": 10,
+    "description": "Snapchat is a camera-first messaging app focused on **ephemeral communication** where photos and videos (Snaps) disappear after viewing. It popularized the use of **augmented reality (AR) Lenses and Filters**, creating a fun way to share moments with friends. The platform also features the **Discover** section for curated professional content and **Snap Maps** for sharing location and seeing friends' activity. Its core design emphasizes moment-to-moment interaction over permanent posting, promoting authentic, in-the-moment sharing. The app features a dedicated tab for **Spotlight**, a curated feed of user-created videos, similar to TikTok. It continuously innovates its AR technology with new, highly interactive Lenses. The unique focus on the camera and disappearing content creates a less pressurized, more playful social environment compared to traditional platforms, emphasizing visual communication. The **Memories** feature provides a private, cloud-based storage space for saving favorite Snaps, defying the ephemeral nature for treasured moments. **Bitmoji integration** allows users to create personalized avatars for richer self-expression in chats and on the Snap Map. The **Games** platform integrates casual, multiplayer gaming directly into the chat environment. Snapchat's commitment to short-burst, authentic video content and pioneering AR technology continues to drive engagement, particularly among younger demographics.",
+    "size": 250,
+    "reviews": 14000000,
+    "ratingAvg": 4.2,
+    "downloads": 1000000000,
+    "ratings": [
+      { "name": "1 star", "count": 1500000 },
+      { "name": "2 star", "count": 900000 },
+      { "name": "3 star", "count": 2000000 },
+      { "name": "4 star", "count": 3200000 },
+      { "name": "5 star", "count": 6400000 }
+    ]
+  },
+  {
+    "image": "https://upload.wikimedia.org/wikipedia/commons/7/7e/Gmail_icon_%282020%29.svg",
+    "title": "Gmail",
+    "companyName": "Google LLC",
+    "id": 15,
+    "description": "Gmail is Google’s smart and secure email service, designed to maximize productivity and minimize clutter. It features **AI-powered spam filtering** and automatic categorization (Primary, Social, Promotions) for better organization. With deep integration of **Google Meet, Chat, and Tasks**, it functions as a unified workspace for seamless personal and professional communication and collaboration across all devices. The mobile app supports features like **Smart Reply** and **Smart Compose**, which use machine learning to suggest responses and complete sentences, significantly speeding up email drafting. Offline mode allows users to read, respond, and search messages without an internet connection, which syncs once back online. Its industry-leading security includes phishing protection and two-factor authentication. Furthermore, the ability to 'undo send' for a short period provides a crucial safety net against accidental email delivery. **Confidential Mode** allows users to set expiration dates on messages and require passcodes for access, enhancing privacy for sensitive communications. The application provides extensive customization for swipe actions, allowing users to quickly archive or delete emails. Users can manage multiple email accounts from different providers (including Outlook and Yahoo) within the single, unified interface. This combination of advanced AI, security, and integration makes Gmail the default choice for millions of users worldwide seeking efficiency and data protection.",
+    "size": 110,
+    "reviews": 10000000,
+    "ratingAvg": 4.1,
+    "downloads": 10000000000,
+    "ratings": [
+      { "name": "1 star", "count": 1200000 },
+      { "name": "2 star", "count": 800000 },
+      { "name": "3 star", "count": 1800000 },
+      { "name": "4 star", "count": 2500000 },
+      { "name": "5 star", "count": 3700000 }
+    ]
+  },
+  {
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/12/Google_Drive_icon_%282020%29.svg/1200px-Google_Drive_icon_%282020%29.svg.png",
+    "title": "Google Drive",
+    "companyName": "Google LLC",
+    "id": 20,
+    "description": "Google Drive provides secure **cloud storage** and file management, enabling users to upload, store, and organize all their documents, photos, and media in one reliable place. It offers **real-time collaboration** features through integration with Docs, Sheets, and Slides, allowing multiple users to edit files simultaneously. Its robust search and file sharing permissions make it an essential tool for teamwork and personal data backup. Drive maintains a comprehensive **revision history**, allowing users to revert to any previous version of a file without losing data. Native file support is extensive, covering everything from Microsoft Office formats to high-resolution design files. The powerful search functionality can identify text within images and PDFs, going beyond just file names. Its primary advantage is its seamless integration into the entire Google ecosystem, making it the central pillar for all cloud-based work and data storage. Users can access and edit files offline, with changes automatically syncing when an internet connection is restored. **Shared Drives** provide dedicated team workspaces with centralized management and ownership, ideal for professional organizations. Drive employs advanced **AI-powered suggestions** to prioritize files needed for upcoming meetings or projects. Furthermore, its API is widely used for third-party service integration, enabling seamless connections with thousands of applications for forms, surveys, and project management. This makes Google Drive far more than simple storage—it is a core platform for productivity and secure file lifecycle management.",
+    "size": 130,
+    "reviews": 7000000,
+    "ratingAvg": 4.4,
+    "downloads": 5000000000,
+    "ratings": [
+      { "name": "1 star", "count": 400000 },
+      { "name": "2 star", "count": 350000 },
+      { "name": "3 star", "count": 950000 },
+      { "name": "4 star", "count": 1900000 },
+      { "name": "5 star", "count": 3400000 }
+    ]
+  },
+  {
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c1/Google_%22G%22_logo.svg/768px-Google_%22G%22_logo.svg.png",
+    "title": "Google",
+    "companyName": "Google LLC",
+    "id": 27,
+    "description": "The Google app is the ultimate portal for accessing the world's information instantly. It combines the power of the **Google Search engine** with a personalized, **AI-driven Discover feed** that shows relevant news, sports, and interests. It supports **voice search** and includes Google Lens for visual searching, serving as a comprehensive, intelligent assistant to answer questions and keep you informed throughout the day. Its core function is to deliver contextual information before you even search, using machine learning to predict user needs. **Google Lens** extends search capability from text to the real world, allowing users to identify objects, translate text, and copy handwriting from images. The application is highly optimized for speed and provides direct answers through snippets and knowledge panels. Furthermore, it manages user-specific actions, such as tracking packages or setting reminders, making it a critical hub for personal productivity and information retrieval. Users can fine-tune their **Discover feed preferences** by indicating which topics and sources they want to see more or less of. The app provides quick access to personal data like flight details and reservation confirmations integrated from Gmail. Its seamless integration with the **Google Assistant** allows for advanced voice commands and smart home control directly from the app. Frequent updates introduce new features, such as augmented reality views for search results (e.g., viewing a 3D animal in your room), making the search experience highly interactive and dynamic.",
+    "size": 90,
+    "reviews": 18000000,
+    "ratingAvg": 4.5,
+    "downloads": 10000000000,
+    "ratings": [
+      { "name": "1 star", "count": 900000 },
+      { "name": "2 star", "count": 700000 },
+      { "name": "3 star", "count": 1800000 },
+      { "name": "4 star", "count": 3500000 },
+      { "name": "5 star", "count": 11100000 }
+    ]
+  },
+  {
+    "image": "https://upload.wikimedia.org/wikipedia/commons/8/87/Google_Chrome_icon_%282011%29.png",
+    "title": "Google Chrome",
+    "companyName": "Google LLC",
+    "id": 19,
+    "description": "Google Chrome is the world's fastest and most secure web browser, offering seamless synchronization of **bookmarks, history, and passwords** across all your devices. Its lightweight design ensures quick page loading, while features like **Incognito Mode** provide privacy. Regular security updates and built-in malware protection make it the reliable choice for safe and efficient web browsing. The browser includes a powerful, integrated **Google Translate** feature that allows one-tap translation of entire webpages. Its **Data Saver** mode (on older versions) or built-in compression helps conserve mobile data usage. The deep integration with Google accounts facilitates easy autofill for forms and secure password management. Chrome's extensive support for developer tools and its market-leading engine ensure optimal performance and compatibility for modern web standards. **Tab Grouping** helps users manage and organize numerous open tabs into collapsible categories for better workflow management. The browser actively checks for **compromised passwords** and alerts users if their credentials have been exposed in a data breach. Its feature for generating **strong passwords** further enhances online security. The ability to push content from the desktop browser to mobile and vice versa ensures true cross-device continuity, making Chrome the standard for modern, secure, and efficient web navigation across the ecosystem.",
+    "size": 140,
+    "reviews": 20000000,
+    "ratingAvg": 4.3,
+    "downloads": 10000000000,
+    "ratings": [
+      { "name": "1 star", "count": 1500000 },
+      { "name": "2 star", "count": 1000000 },
+      { "name": "3 star", "count": 2500000 },
+      { "name": "4 star", "count": 4500000 },
+      { "name": "5 star", "count": 10500000 }
+    ]
+  },
+  {
+    "image": "https://upload.wikimedia.org/wikipedia/commons/8/8d/Microsoft_Word_2013-2019_logo.svg",
+    "title": "Microsoft Word",
+    "companyName": "Microsoft Corporation",
+    "id": 28,
+    "description": "Microsoft Word is the global standard for word processing, enabling users to create, edit, and view documents with unmatched formatting fidelity. It supports advanced features like **track changes, collaboration tools, and rich media insertion**. Whether drafting a professional report or an essay, Word ensures compatibility and robust editing capabilities on any device, syncing automatically via OneDrive. The mobile version is optimized for touch interaction, making precise editing and commenting straightforward even without a keyboard. Its built-in **Grammar and Spell Check** features are industry-leading, assisting users in producing polished, error-free text. The integration of the **Read Aloud** feature helps with proofreading and accessibility. Furthermore, its extensive template library provides professional starting points for resumes, letters, and reports, streamlining document creation for all users. The **Dictate** feature allows hands-free document creation using voice recognition, greatly improving efficiency. **Integrated Researcher** helps users find credible sources and citations directly within the document creation process. The **Immersive Reader** enhances reading focus by minimizing distractions and adjusting text size/spacing. Its commitment to cross-platform consistency and cloud backup ensures that professional documents can be created, edited, and shared with complete confidence in data integrity and formatting accuracy, regardless of the device in use.",
+    "size": 120,
+    "reviews": 4000000,
+    "ratingAvg": 4.5,
+    "downloads": 1000000000,
+    "ratings": [
+      { "name": "1 star", "count": 200000 },
+      { "name": "2 star", "count": 150000 },
+      { "name": "3 star", "count": 550000 },
+      { "name": "4 star", "count": 1000000 },
+      { "name": "5 star", "count": 2100000 }
+    ]
+  },
+  {
+    "image": "https://logos-world.net/wp-content/uploads/2022/05/Google-Photos-Symbol.png",
+    "title": "Google Photos",
+    "companyName": "Google LLC",
+    "id": 13,
+    "description": "Google Photos is the intelligent home for all your memories, offering secure, high-quality **cloud backup** for your photos and videos. Its revolutionary **AI search capability** lets you find images based on content, location, or date without manual tagging. The app also features powerful, one-tap editing tools, automatic creation of albums and movies, and easy, private sharing with friends and family. The **Memories** feature resurfaces past photos and videos from previous years or specific events, providing nostalgic enjoyment. The **Locked Folder** allows users to securely hide sensitive photos, protecting them with a device passcode. Its advanced editing suite includes sophisticated tools like **Magic Eraser** (on supported devices) and color pop. The platform's ability to automatically group faces and suggest sharing albums with people in the photos makes it a highly personalized and collaborative storage solution. Users benefit from the automated removal of blurry or poor-quality duplicates, optimizing storage space. **Cinematic Photos** automatically adds subtle 3D effects to still images, bringing them to life. The app supports easy printing of photo books and physical prints through integrated services. Its powerful machine learning categorizes massive photo libraries with minimal user effort, focusing on surfacing the most cherished moments rather than merely storing files, making it a critical personal archive.",
+    "size": 150,
+    "reviews": 9000000,
+    "ratingAvg": 4.4,
+    "downloads": 5000000000,
+    "ratings": [
+      { "name": "1 star", "count": 500000 },
+      { "name": "2 star", "count": 400000 },
+      { "name": "3 star", "count": 1100000 },
+      { "name": "4 star", "count": 2200000 },
+      { "name": "5 star", "count": 4800000 }
+    ]
+  },
+  {
+    "image": "https://freelogopng.com/images/all_img/1658834095reddit-logo-png.png",
+    "title": "Reddit",
+    "companyName": "Reddit Inc.",
+    "id": 25,
+    "description": "Reddit is often called the 'front page of the internet,' providing a massive collection of user-run forums known as **subreddits**, covering virtually every topic and niche interest imaginable. It's a platform driven by community votes, where **upvotes and downvotes** determine content visibility. Users can engage in detailed discussions, follow trending news, and share content in an environment that prioritizes raw, authentic community interaction. The platform offers a unique mix of long-form text posts, images, and video content, catering to diverse engagement preferences. Its **Ask Me Anything (AMA)** feature provides direct access to experts and celebrities for Q&A sessions. **Reddit Premium** offers an ad-free experience and exclusive virtual currency (Coins/Awards) for acknowledging popular content. Its decentralized community management allows for hyper-specific moderation, fostering focused, deep-dive discussions that are unique to the platform. Users can join dedicated **Live Chat threads** for real-time discussion of major events or topics. The **Gifting of Awards** allows users to show appreciation and support to content creators. Reddit's open nature and community-driven content curation make it a powerful source for specialized, grassroots information and niche expertise that cannot be found on mainstream social media platforms. The mobile app optimizes navigation between subreddits and offers personalized feed options to filter content based on interest and popularity.",
+    "size": 160,
+    "reviews": 6000000,
+    "ratingAvg": 4.4,
+    "downloads": 100000000,
+    "ratings": [
+      { "name": "1 star", "count": 300000 },
+      { "name": "2 star", "count": 200000 },
+      { "name": "3 star", "count": 800000 },
+      { "name": "4 star", "count": 1600000 },
+      { "name": "5 star", "count": 3100000 }
+    ]
+  },
+  {
+    "image": "https://upload.wikimedia.org/wikipedia/en/thumb/f/f4/Baidu.svg/2560px-Baidu.svg.png",
+    "title": "Baidu",
+    "companyName": "Baidu, Inc.",
+    "id": 26,
+    "description": "Baidu serves as China's leading search engine and a comprehensive internet services provider, offering a localized experience for the Chinese-speaking world. Beyond its core **search functionality**, it provides a full suite of services, including **maps, news feeds, cloud storage, and an online encyclopedia**. It is the primary gateway for users to explore and interact with the Chinese internet ecosystem. Baidu's search is highly optimized for Mandarin language queries and local cultural nuances, making its relevance unmatched in the region. **Baidu Maps** offers detailed, accurate street-level navigation and public transport information specific to Chinese cities. The **Baidu PostBar (Tieba)** is one of the world's largest Chinese communication platforms, fostering massive online communities around diverse interests. Furthermore, Baidu heavily invests in **AI and autonomous driving technology**, showcasing its commitment to pioneering next-generation internet services within China and beyond. **Baidu Knows (Zhidao)** functions as a highly popular community-driven Q&A platform, leveraging the knowledge of millions of users. **Baidu Translate** provides real-time translation for text and voice, essential for cross-lingual communication. The integration of its own mobile operating system, **DuerOS**, into smart devices expands its ecosystem presence. Its continuous adaptation to China's unique internet environment, including strict content curation and optimization for domestic content, makes it the indispensable, full-service digital portal for the region's vast user base.",
+    "size": 95,
+    "reviews": 4000000,
+    "ratingAvg": 4.0,
+    "downloads": 500000000,
+    "ratings": [
+      { "name": "1 star", "count": 500000 },
+      { "name": "2 star", "count": 400000 },
+      { "name": "3 star", "count": 800000 },
+      { "name": "4 star", "count": 1000000 },
+      { "name": "5 star", "count": 1300000 }
+    ]
+  },
+  {
+    "image": "https://logos-world.net/wp-content/uploads/2021/03/Trello-Logo-2021-present.png",
+    "title": "Trello",
+    "companyName": "Atlassian",
+    "id": 24,
+    "description": "Trello is a highly intuitive, visual **project management** tool based on the Kanban methodology, utilizing **boards, lists, and cards** to organize tasks and workflow. It is perfect for teams and individuals needing clear, adaptable structure. Users can assign members, set deadlines, add checklists, and attach files to cards, providing a powerful, flexible solution for collaborative planning and goal tracking. The application is entirely **cloud-based** and syncs instantly across all devices, making remote team coordination effortless. It supports extensive customization with **Power-Ups**, which integrate third-party services like Slack, Google Drive, and Salesforce directly into the boards. Features like **Calendar View and Timeline View** provide different visual perspectives on project progress, aiding in strategic planning. Trello's drag-and-drop interface and simple automation rules (via Butler) make complex project management accessible to non-technical users, ensuring workflow clarity for every kind of task. **Templates** are available for dozens of common use cases, accelerating the setup process for new projects. **Labels and filters** allow for quick categorization and visualization of priorities and bottlenecks. The ability to embed rich content and media directly onto cards makes them comprehensive sources of information. Trello's simple, visual approach democratizes project management, making it an ideal choice for both personal task tracking and complex, multi-stakeholder team workflows, offering complete transparency across the entire process.",
+    "size": 85,
+    "reviews": 2000000,
+    "ratingAvg": 4.5,
+    "downloads": 50000000,
+    "ratings": [
+      { "name": "1 star", "count": 100000 },
+      { "name": "2 star", "count": 50000 },
+      { "name": "3 star", "count": 250000 },
+      { "name": "4 star", "count": 500000 },
+      { "name": "5 star", "count": 1100000 }
+    ]
+  },
+  {
+    "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTCNqsvVyQOtCjFwRmpIwPHo34qiOdNwe1ftw&s",
+    "title": "Microsoft Outlook",
+    "companyName": "Microsoft Corporation",
+    "id": 12,
+    "description": "Microsoft Outlook is the professional standard for unified communication and scheduling, expertly combining **email, calendar, contacts, and file management** in one seamless interface. Its **Focused Inbox** uses AI to prioritize important messages, reducing distraction. Deep integration with Microsoft 365 services ensures professionals can manage their work schedule, join meetings, and access documents efficiently from anywhere. The built-in **Calendar** features include meeting scheduling, availability sharing, and RSVP tracking, simplifying professional time management. Users can easily attach files directly from **OneDrive or other cloud services** without leaving the app. Its robust security and compliance features meet enterprise standards, protecting sensitive communication. Outlook’s advanced search functionality allows for quick retrieval of old emails, and the ability to link multiple email accounts (including Gmail) makes it a comprehensive tool for managing all digital correspondence in one secure place. The **Play My Emails** feature uses Cortana to read and summarize messages hands-free, ideal for commuting. Users can quickly create **Tasks** directly from an email, integrating workflow management. Customizable **Swipe Gestures** allow for fast, efficient inbox triage, tailoring the experience to individual workflow needs. Its unified platform minimizes app-switching, consolidating email, meetings, and contacts into a single, highly efficient control center for modern professional productivity and communication.",
+    "size": 130,
+    "reviews": 6000000,
+    "ratingAvg": 4.6,
+    "downloads": 1000000000,
+    "ratings": [
+      { "name": "1 star", "count": 300000 },
+      { "name": "2 star", "count": 200000 },
+      { "name": "3 star", "count": 700000 },
+      { "name": "4 star", "count": 1500000 },
+      { "name": "5 star", "count": 3300000 }
+    ]
+  },
+  {
+    "image": "https://e7.pngegg.com/pngimages/946/191/png-clipart-flipkart-e-commerce-logo-bangalore-chief-executive-others-miscellaneous-blue-thumbnail.png",
+    "title": "Flipkart",
+    "companyName": "Flipkart Internet Private Limited",
+    "id": 11,
+    "description": "Flipkart stands as a premier Indian e-commerce giant, offering a vast marketplace for products ranging from high-end electronics and trendy fashion to daily household needs. The app provides a localized, secure, and user-friendly shopping experience with features like **easy returns, Cash on Delivery (COD)** options, and exclusive sales events, making it a reliable choice for online shoppers in India. The platform hosts massive, high-demand sales events like 'The Big Billion Days,' offering deep discounts across categories. Its **Flipkart Plus** loyalty program provides perks like early access to sales and faster shipping, enhancing customer retention. Features like **Image Search** and product video demonstrations aid in informed purchase decisions. Flipkart's extensive logistics network ensures reliable, time-bound delivery across diverse geographic regions, solidifying its position as a market leader in the competitive Indian e-commerce space. The platform integrates localized language options, catering to a broader segment of the Indian population. **Flipkart Money** offers a digital wallet solution for quicker checkouts and refunds. The company’s commitment to providing robust **Fraud Protection** secures both buyers and sellers on the platform. Furthermore, its continuous focus on expanding its grocery and hyperlocal delivery services ensures it meets the daily essential needs of its urban and semi-urban customer base, making it a truly comprehensive retail partner.",
+    "size": 110,
+    "reviews": 11000000,
+    "ratingAvg": 4.2,
+    "downloads": 500000000,
+    "ratings": [
+      { "name": "1 star", "count": 1200000 },
+      { "name": "2 star", "count": 900000 },
+      { "name": "3 star", "count": 1900000 },
+      { "name": "4 star", "count": 2800000 },
+      { "name": "5 star", "count": 4200000 }
+    ]
+  },
+  {
+    "image": "https://play-lh.googleusercontent.com/WW5DkF_uytqj4_kY-YJJ0M8zoTqowXSjsSc_oUh08kyxPXuUCtYp_AUn37zGMPdevLbQ=w240-h480-rw",
+    "title": "Samsung Internet Browser",
+    "companyName": "Samsung Electronics Co., Ltd.",
+    "id": 31,
+    "description": "Optimized specifically for Samsung Galaxy devices, this browser delivers a fast, stable, and highly customizable web experience. It features **Secret Mode for privacy**, supports extensions like **Ad Blockers**, and utilizes Smart Anti-Tracking technology. The browser is designed for efficiency and security, ensuring a comfortable and clutter-free exploration of the internet. It includes **Biometric Login** for securing Secret Mode and saved passwords, offering a higher level of personal privacy than standard browsers. Features like **Smart Anti-Tracking** actively prevent cross-site tracking, protecting users' browsing history from advertisers. The **Video Assistant** provides a floating interface for controlling video playback on webpages. Its deep integration with Samsung Pass allows for easy, secure autofill of user credentials, enhancing overall security and seamless usability within the Samsung ecosystem. The browser supports a wide range of popular **Content Blockers** to minimize intrusive ads and speed up page loading times. It offers a unique **Scrolling Screenshot** feature, allowing users to capture an entire webpage, not just the visible screen area. The customizable bottom navigation bar ensures one-handed accessibility to key functions like back/forward and tabs. Samsung Internet prioritizes user privacy and performance, providing a highly optimized and secure alternative to generic mobile browsers, especially for Samsung device owners.",
+    "size": 120,
+    "reviews": 4000000,
+    "ratingAvg": 4.3,
+    "downloads": 1000000000,
+    "ratings": [
+      { "name": "1 star", "count": 200000 },
+      { "name": "2 star", "count": 150000 },
+      { "name": "3 star", "count": 550000 },
+      { "name": "4 star", "count": 1000000 },
+      { "name": "5 star", "count": 2100000 }
+    ]
+  },
+  {
+    "image": "https://upload.wikimedia.org/wikipedia/commons/9/95/Twitter_new_X_logo.png",
+    "title": "X (formerly Twitter)",
+    "companyName": "X Corp.",
+    "id": 9,
+    "description": "X is the global platform for real-time public conversations, where users can quickly access breaking news, political commentary, and trending topics through short-form posts. It serves as a vital tool for immediate information dissemination and allows for direct engagement with public figures, journalists, and global conversations as they happen. The platform emphasizes speed and conciseness, using a feed structured to show the most recent and relevant information immediately. Features like **Community Notes** allow users to add critical context to misleading posts, promoting public accountability. The **Spaces** feature facilitates live audio conversations, expanding communication beyond text. **X Premium** subscriptions offer increased post length, advanced features, and a blue checkmark, enhancing visibility and engagement for premium users. It remains the essential platform for following developing stories and participating in instantaneous global discourse. The integrated **Search and Trend algorithms** allow users to quickly identify what is gaining traction globally or within specific geographies. **Direct Messages (DMs)** support encrypted communication for private conversations. The platform’s open nature fosters a unique environment for viral marketing and citizen journalism, providing unfiltered views on current events. Continuous updates focus on making X a broader 'everything app,' integrating features beyond social networking, solidifying its role as a primary source for both niche and mainstream global information.",
+    "size": 170,
+    "reviews": 18000000,
+    "ratingAvg": 4.1,
+    "downloads": 1000000000,
+    "ratings": [
+      { "name": "1 star", "count": 2000000 },
+      { "name": "2 star", "count": 1500000 },
+      { "name": "3 star", "count": 3000000 },
+      { "name": "4 star", "count": 4500000 },
+      { "name": "5 star", "count": 7000000 }
+    ]
+  },
+  {
+    "image": "https://e7.pngegg.com/pngimages/754/192/png-clipart-yahoo-mail-logo-nfl-yahoo-sports-mobile-app-for-windows-icons-yahoo-mail-miscellaneous-purple.png",
+    "title": "Yahoo Mail",
+    "companyName": "Yahoo",
+    "id": 17,
+    "description": "Yahoo Mail offers a robust, highly reliable email service, featuring a massive **1TB of free email storage** and a clean, user-friendly interface. It excels with customizable swipes, smart organization tools, and built-in features for viewing packages and deals from retail emails. It provides a secure and powerful solution for managing high volumes of both personal and professional correspondence. The app's dedicated **Subscription View** helps users easily see all their email newsletters in one place and unsubscribe with a single tap. **Disposable email addresses** can be created to protect the user's main email from spam and unauthorized usage. The interface includes extensive customization options, allowing users to tailor themes and layout preferences. Yahoo Mail is designed to handle the massive storage requirements of modern users while providing strong anti-spam and organizational tools for a streamlined inbox experience. It features **Advanced Search Filters** that allow users to quickly find photos, documents, and files shared in emails, independent of search terms. The integration of a built-in **Calendar** simplifies scheduling and event management directly from an email. Users can manage multiple non-Yahoo email accounts seamlessly within the same app, centralizing all communication. Its comprehensive security measures, including strong encryption and advanced spam filtering, ensure that the large storage capacity remains a safe and reliable archive for all personal and business communications.",
+    "size": 115,
+    "reviews": 3000000,
+    "ratingAvg": 4.0,
+    "downloads": 100000000,
+    "ratings": [
+      { "name": "1 star", "count": 400000 },
+      { "name": "2 star", "count": 300000 },
+      { "name": "3 star", "count": 700000 },
+      { "name": "4 star", "count": 800000 },
+      { "name": "5 star", "count": 800000 }
+    ]
+  },
+  {
+    "image": "https://img.freepik.com/premium-photo/3d-render-ebay-logo-translucent-glossy-layers-floating-steadily-neon-blue-yellow-red-outlin_1020495-783564.jpg",
+    "title": "eBay",
+    "companyName": "eBay Inc.",
+    "id": 18,
+    "description": "eBay is the world's original online marketplace, connecting millions of buyers and sellers for unique and diverse inventory. It supports both **auction-style bidding** and 'Buy It Now' pricing on everything from rare collectibles and used vehicles to brand-new electronics and clothing. Its secure payment system and robust buyer protection policies ensure a trustworthy and dynamic trading experience globally. The mobile app provides **real-time notifications** for watched items and bids, ensuring users never miss an opportunity to win an auction. Features like the **Barcode Scanner** allow users to quickly list items for sale by scanning their product packaging. It offers personalized feeds based on saved searches and browsing history, driving relevant product discovery. The platform supports a vast international shipping network and diverse payment methods, making it a truly borderless market for consumer goods and unique items alike. **Price Guide** features for collectibles help users determine fair market value before listing or bidding. The **Sell Faster** tools provide quick, smart suggestions for pricing and listing optimization to help sellers move inventory quickly. Users benefit from the robust **Seller Rating** system, which builds trust through transparent performance metrics. With dedicated customer support and a guarantee against fraudulent transactions, eBay remains the premier platform for discovering rare finds, securing the best deals, and engaging in transparent global trade, offering unmatched variety and flexibility in its transaction models.",
+    "size": 105,
+    "reviews": 4000000,
+    "ratingAvg": 4.4,
+    "downloads": 500000000,
+    "ratings": [
+      { "name": "1 star", "count": 200000 },
+      { "name": "2 star", "count": 150000 },
+      { "name": "3 star", "count": 550000 },
+      { "name": "4 star", "count": 1000000 },
+      { "name": "5 star", "count": 2100000 }
+    ]
+  },
+  {
+    "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTayrTZwfe00-1p6u8ZrDWN7EY4Rsn3BwAOhw&s",
+    "title": "Google Meet",
+    "companyName": "Google LLC",
+    "id": 32,
+    "description": "Google Meet is Google’s enterprise-grade video conferencing solution, offering secure, high-definition video meetings for remote teams and large educational groups. It features **screen sharing, live captioning, and background noise cancellation** for professional clarity. Deeply integrated with Gmail and Calendar, it provides an easy, reliable way to instantly join and host large-scale video calls and webinars. The platform ensures high-level security with **meeting encryption** and robust anti-abuse measures. Users can easily share meeting links and join directly from a Google Calendar invite without needing an account. Advanced features include **hand raising** for orderly participation and customizable video layouts. Meet's reliable performance and seamless cross-device compatibility, coupled with its integration across the Google workspace, make it an indispensable tool for efficient remote collaboration and virtual learning environments. The **Companion Mode** allows users to utilize a second screen for chat, polls, and Q&A without disrupting the main video feed. **Polling and Q&A features** are integrated for audience engagement during presentations. **Breakout Rooms** can be created to facilitate small group discussions within a larger meeting structure. Its ability to record meetings and save them directly to Google Drive ensures easy archiving and sharing of content. The continuous enhancement of its AI features, such as improved lighting adjustments and automatic framing, solidifies Google Meet as a flexible, secure, and smart platform for all types of virtual communication.",
+    "size": 150,
+    "reviews": 5000000,
+    "ratingAvg": 4.3,
+    "downloads": 1000000000,
+    "ratings": [
+      { "name": "1 star", "count": 300000 },
+      { "name": "2 star", "count": 250000 },
+      { "name": "3 star", "count": 750000 },
+      { "name": "4 star", "count": 1300000 },
+      { "name": "5 star", "count": 2400000 }
+    ]
+  }
+]
