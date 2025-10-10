@@ -2,6 +2,8 @@
 import { useNavigate } from 'react-router';
 import App from '../App/App';
 import { Suspense } from 'react';
+import Loading from '../../components/Loading';
+
 
 const Apps = ({homeAppsData}) => {
     const navigate = useNavigate();
@@ -12,7 +14,7 @@ const Apps = ({homeAppsData}) => {
                 <h1 className='text-4xl font-bold mb-5'>Trending Apps</h1>
                 <p>Explore All Trending Apps on the Market developed by us</p>
             </div>
-            <Suspense fallback={<span>Loading...</span>}>
+            <Suspense fallback={<Loading></Loading>}>
                 <div className='grid grid-cols-1 md:grid-cols-4 gap-4 '>
                     {
                     homeAppsData.slice(0, 8).map(singleApp => <App 

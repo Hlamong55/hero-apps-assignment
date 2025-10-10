@@ -37,16 +37,18 @@ const Navbar = () => {
             <Link to="/allApps">Installation</Link>
           </ul>
         </div>
-        <img src="/src/assets/logo.png" alt="" className="w-11 h-11" />
-        <a className="text-xl text-purple-700 font-bold">HERO.IO</a>
+        <Link to='/'>
+           <img src="/src/assets/logo.png" alt="" className="w-11 h-11" />
+        </Link>
+        <span className="text-xl text-purple-700 font-bold">HERO.IO</span>
       </div>
       <div className="navbar-center hidden lg:flex">
-        <ul className="menu menu-horizontal px-1">
+        <ul className="menu menu-horizontal px-1.5">
           <NavLink
             to="/"
             className={({ isActive }) =>
               isActive
-                ? "text-purple-600 font-semibold border-b-2 border-purple-600 mr-3"
+                ? "text-purple-600 font-semibold border-b-2 border-purple-600 mr-3.5"
                 : "text-gray-600 hover:text-purple-500 mr-3"
             }
           >
@@ -57,7 +59,7 @@ const Navbar = () => {
             to="/apps"
             className={({ isActive }) =>
               isActive
-                ? "text-purple-600 font-semibold border-b-2 border-purple-600 mr-3"
+                ? "text-purple-600 font-semibold border-b-2 border-purple-600 mr-3.5"
                 : "text-gray-600 hover:text-purple-500 mr-3"
             }
           >
