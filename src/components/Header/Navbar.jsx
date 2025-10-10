@@ -1,5 +1,6 @@
 import React from "react";
-import { Link, Links } from "react-router";
+import { Link } from "react-router";
+import { NavLink } from "react-router-dom";
 
 const Navbar = () => {
   return (
@@ -27,15 +28,13 @@ const Navbar = () => {
             tabIndex={0}
             className="menu menu-sm dropdown-content bg-base-100 rounded-box z-1 mt-3 w-52 p-2 shadow"
           >
-            <li>
-              <a>Home</a>
-            </li>
-            <li>
-              <a>Apps</a>
-            </li>
-            <li>
-              <a>Installation</a>
-            </li>
+            <Link to="/" className="mr-3">
+              Home
+            </Link>
+            <Link to="/apps" className="mr-3">
+              Apps
+            </Link>
+            <Link to="/allApps">Installation</Link>
           </ul>
         </div>
         <img src="/src/assets/logo.png" alt="" className="w-11 h-11" />
@@ -43,9 +42,38 @@ const Navbar = () => {
       </div>
       <div className="navbar-center hidden lg:flex">
         <ul className="menu menu-horizontal px-1">
-          <Link to="/" className='mr-3'>Home</Link>
-          <Link to="/apps" className='mr-3'>Apps</Link>
-          <Link to="/allApps">Installation</Link>
+          <NavLink
+            to="/"
+            className={({ isActive }) =>
+              isActive
+                ? "text-purple-600 font-semibold border-b-2 border-purple-600 mr-3"
+                : "text-gray-600 hover:text-purple-500 mr-3"
+            }
+          >
+            Home
+          </NavLink>
+
+          <NavLink
+            to="/apps"
+            className={({ isActive }) =>
+              isActive
+                ? "text-purple-600 font-semibold border-b-2 border-purple-600 mr-3"
+                : "text-gray-600 hover:text-purple-500 mr-3"
+            }
+          >
+            Apps
+          </NavLink>
+
+          <NavLink
+            to="/installation"
+            className={({ isActive }) =>
+              isActive
+                ? "text-purple-600 font-semibold border-b-2 border-purple-600"
+                : "text-gray-600 hover:text-purple-500"
+            }
+          >
+            Installation
+          </NavLink>
         </ul>
       </div>
       <div className="navbar-end">
